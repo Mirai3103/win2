@@ -1,0 +1,133 @@
+{
+  "FromAlternativeSources": false,
+  "TotalCount": 9,
+  "Filters": {
+    "country": [
+      {
+        "id": "566",
+        "text": "Nigeria",
+        "formattedText": "Nigeria",
+        "icon": "flag flag-ng",
+        "count": 0
+      },
+      {
+        "id": "840",
+        "text": "United States",
+        "formattedText": "United States",
+        "icon": "flag flag-us",
+        "count": 0
+      },
+      {
+        "id": "704",
+        "text": "Vietnam",
+        "formattedText": "Vietnam",
+        "icon": "flag flag-vn",
+        "count": 0
+      },
+      {
+        "id": "826",
+        "text": "United Kingdom",
+        "formattedText": "United Kingdom",
+        "icon": "flag flag-gb",
+        "count": 0
+      },
+      {
+        "id": "124",
+        "text": "Canada",
+        "formattedText": "Canada",
+        "icon": "flag flag-ca",
+        "count": 0
+      },
+      {
+        "id": "356",
+        "text": "India",
+        "formattedText": "India",
+        "icon": "flag flag-in",
+        "count": 0
+      },
+      {
+        "id": "586",
+        "text": "Pakistan",
+        "formattedText": "Pakistan",
+        "icon": "flag flag-pk",
+        "count": 0
+      },
+      {
+        "id": "608",
+        "text": "Philippines",
+        "formattedText": "Philippines",
+        "icon": "flag flag-ph",
+        "count": 0
+      },
+      {
+        "id": "50",
+        "text": "Bangladesh",
+        "formattedText": "Bangladesh",
+        "icon": "flag flag-bd",
+        "count": 0
+      }
+    ]
+  },
+  "Data": [
+    {
+      "Country": 566,
+      "Share": 0.8822230048873585,
+      "ShareList": {
+        "shopinverse.com": 1
+      },
+      "Change": -0.16206677876035624,
+      "AvgVisitDuration": 265.45184279928776,
+      "PagePerVisit": 4.357633429376329,
+      "BounceRate": 0.42415453980979,
+      "Rank": 3483
+    },
+    {
+      "Country": 840,
+      "Share": 0.06305118100429788,
+      "ShareList": {
+        "shopinverse.com": 1
+      },
+      "Change": -0.03771511479998546,
+      "AvgVisitDuration": 220.642233613365,
+      "PagePerVisit": 5.7174364511842315,
+      "BounceRate": 0.4454822012988522,
+      "Rank": 720663
+    },
+    {
+      "Country": 704,
+      "Share": 0.015027005681452217,
+      "ShareList": {
+        "shopinverse.com": 1
+      },
+      "Change": -0.38154398035527015,
+      "AvgVisitDuration": 120.41154305198432,
+      "PagePerVisit": 3.12293710182769,
+      "BounceRate": 0.43123540838801244,
+      "Rank": 130318
+    },
+    {
+      "Country": 826,
+      "Share": 0.012066311820636149,
+      "ShareList": {
+        "shopinverse.com": 1
+      },
+      "Change": -0.2285206080615937,
+      "AvgVisitDuration": 0,
+      "PagePerVisit": 1.0300633746192025,
+      "BounceRate": 0.40652153247898287,
+      "Rank": 0
+    },
+    {
+      "Country": 124,
+      "Share": 0.010449890067686223,
+      "ShareList": {
+        "shopinverse.com": 1
+      },
+      "Change": 0.23804243930258284,
+      "AvgVisitDuration": 45.831510762936446,
+      "PagePerVisit": 1.9847497227620121,
+      "BounceRate": 0.35473401638240293,
+      "Rank": 0
+    }
+  ]
+}
