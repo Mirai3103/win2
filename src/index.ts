@@ -9,7 +9,7 @@ import {
 } from "./util/metric";
 
 const END_PAGE = 460;
-const START_PAGE = 4;
+const START_PAGE = 19;
 
 const API_URL = (page: number) =>
 	`https://mkp-api.uppromote.com/api/v1/marketplace-offer/find-offer/datatable/data?page=${page}&per_page=20&keyword=&sort_by=most_relevant&sort=&tab%5B0%5D=all-offers&pathPage=%2Foffers%2Ffind-offers&mobile=false`;
@@ -67,6 +67,9 @@ async function transform(
 	data: any[],
 	token: string
 ): Promise<Record<string, string | number>[]> {
+	// Giới hạn tốc độ gửi request 1p/1 lần
+	console.log("⏳ Đang chờ 60 giây trước khi gửi tiếp...");
+	await new Promise((resolve) => setTimeout(resolve, 60000));
 	return Promise.all(
 		data.map(async (item) => {
 			const website = await getWebsite(item.shop_id, token);
