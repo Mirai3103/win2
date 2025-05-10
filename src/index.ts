@@ -73,6 +73,9 @@ async function transform(
 	data: any[],
 	token: string
 ): Promise<Record<string, string | number>[]> {
+	// Giới hạn tốc độ gửi request 1p/1 lần
+	console.log("⏳ Đang chờ 60 giây trước khi gửi tiếp...");
+	await new Promise((resolve) => setTimeout(resolve, 60000));
 	return Promise.all(
 		data.map(async (item) => {
 			const website = await getWebsite(item.shop_id, token);
