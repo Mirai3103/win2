@@ -9,13 +9,13 @@ import {
   getMonthlyVisits,
 } from "./util/metric";
 
-const TOTAL_ROWS = 360;
+const TOTAL_ROWS = 2000;
 const BATCH_SIZE = 100;
 
 const service = new GoogleSheetService(process.env.APP_SCRIPT_URL2!);
 let callTime = 0;
 
-for (let i = 202; i < TOTAL_ROWS; i += BATCH_SIZE) {
+for (let i = 2; i < TOTAL_ROWS; i += BATCH_SIZE) {
   const processRows = await service.readRange(
     process.env.SPREADSHEET_ID!,
     process.env.SHEET_NAME!,
@@ -72,7 +72,7 @@ for (let i = 202; i < TOTAL_ROWS; i += BATCH_SIZE) {
 
     await new Promise((resolve) => setTimeout(resolve, 2000)); // nghỉ 2s
 
-    if (callTime >= 50) {
+    if (callTime >= 30) {
       console.log(`🕒 Nghỉ 2 phút do đạt giới hạn call`);
       await new Promise((resolve) => setTimeout(resolve, 60 * 1000));
       callTime = 0;

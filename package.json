@@ -15,6 +15,7 @@
     "fetch-cookie": "^3.1.0",
     "fs": "^0.0.1-security",
     "got": "^14.4.7",
+    "https-proxy-agent": "^7.0.6",
     "node-fetch": "2",
     "tough-cookie": "^5.1.2",
     "xlsx": "^0.18.5"
