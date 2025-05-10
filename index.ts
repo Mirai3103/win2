@@ -1,0 +1,1 @@
+console.log(process.env.APP_SCRIPT_URL)

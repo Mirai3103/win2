@@ -182,7 +182,7 @@ function secondsToHMS(seconds: number): string {
 export function getDomainFromUrl(url: string): string {
 	const match = url.match(/^(?:https?:\/\/)?(?:www\.)?([^\/]+)/);
 	if (match) {
-		return match[1]!;
+		return match[1]!.split("?")[0]!; // Lấy phần trước dấu ?
 	}
 	return url;
 }

@@ -8,13 +8,19 @@ import {
 	getMonthlyVisits,
 } from "./util/metric";
 
-const END_PAGE = 460;
-const START_PAGE = 4;
+const END_PAGE = parseInt(process.env.END_PAGE || "432");
+const START_PAGE = parseInt(process.env.START_PAGE || "1");
+if (isNaN(END_PAGE) || isNaN(START_PAGE)) {
+	console.error(
+		"❌ Lỗi: END_PAGE và START_PAGE phải là số nguyên hợp lệ."
+	);
+	process.exit(1);
+}
 
 const API_URL = (page: number) =>
 	`https://mkp-api.uppromote.com/api/v1/marketplace-offer/find-offer/datatable/data?page=${page}&per_page=20&keyword=&sort_by=most_relevant&sort=&tab%5B0%5D=all-offers&pathPage=%2Foffers%2Ffind-offers&mobile=false`;
 
-const SHEET_API_URL = process.env.APP_SCRIPT_URL!;
+const SHEET_API_URL = process.env.APP_SCRIPT_URL ? process.env.APP_SCRIPT_URL : (() => { throw new Error("❌ Không tìm thấy biến môi trường APP_SCRIPT_URL"); })();
 
 async function fetchPage(page: number, token: string) {
 	const res = await got(API_URL(page), {
