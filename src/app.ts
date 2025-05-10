@@ -9,13 +9,13 @@ import {
   getMonthlyVisits,
 } from "./util/metric";
 
-const TOTAL_ROWS = 2221;
+const TOTAL_ROWS = 360;
 const BATCH_SIZE = 100;
 
 const service = new GoogleSheetService(process.env.APP_SCRIPT_URL2!);
 let callTime = 0;
 
-for (let i = 358; i < TOTAL_ROWS; i += BATCH_SIZE) {
+for (let i = 202; i < TOTAL_ROWS; i += BATCH_SIZE) {
   const processRows = await service.readRange(
     process.env.SPREADSHEET_ID!,
     process.env.SHEET_NAME!,

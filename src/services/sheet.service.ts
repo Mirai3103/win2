@@ -56,6 +56,7 @@ export class GoogleSheetService {
     url.searchParams.set("endRowIndex", endRowIndex.toString());
     const res = await fetch(url.toString());
     if (!res.ok) throw new Error(await res.text());
+    console.log(url.toString());
     return await res.json() as any; // Trả về Array<Record<string, any>>
   }
 }
